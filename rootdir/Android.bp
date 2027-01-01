@@ -1,0 +1,23 @@
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+prebuilt_etc {
+    name: "fstab.qcom",
+    src: "etc/fstab.qcom",
+    ramdisk_available: true,
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.overlay.rc",
+    src: "etc/init.mmi.overlay.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+install_symlink {
+    name: "tas2557_cal_symlink",
+    installed_location: "firmware/tas2557_cal.bin",
+    symlink_target: "/mnt/vendor/persist/audio/tas2557_cal.bin",
+    vendor: true,
+}

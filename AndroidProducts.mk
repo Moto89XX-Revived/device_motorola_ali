@@ -13,11 +13,5 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-# inherit Moto G6 device config
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_ali.mk
-
-COMMON_LUNCH_CHOICES := \
-    lineage_ali-user \
-    lineage_ali-userdebug \
-    lineage_ali-eng

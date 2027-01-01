@@ -8,11 +8,9 @@ vendor/etc/acdbdata/common/Headset_cal.acdb
 vendor/etc/acdbdata/common/Speaker_cal.acdb
 
 # Camera
-vendor/lib/hw/camera.msm8953.so|3696b9e377f8b6e77c6ece5a63603019ddc84bbc
+vendor/lib/hw/camera.msm8953.so|3696b9e377f8b6e77c6ece5a63603019ddc84bbc|10fd785d73f24616783a33e79685ff2026e20945
 vendor/lib/libmot_lux_standardization.so
-vendor/lib/libS5k2l7Pdaf.so
-vendor/lib/libS5k2l7PdafCamif.so
-vendor/lib/libgralloc1.so
+vendor/lib/libgralloc1.so;DISABLE_CHECKELF|f1455fd1d2aad43de4ffa864215a6064a2041154|b0fc7e522117cb934da2f0f62fff70bd7bc2c282
 vendor/lib/libmotocalibration.so
 vendor/lib/libcapiv2svacnn.so
 vendor/lib/libcapiv2vop.so
@@ -34,8 +32,8 @@ vendor/lib/libqomx_jpegenc.so
 vendor/lib/libqomx_jpegenc_pipe.so
 vendor/lib/libremosaic_daemon.so
 vendor/lib/libSonyDefocus.so
-vendor/lib/libSonyDualPDLibrary.so
-vendor/lib/libSonyDualPDParam.so
+vendor/lib/libSonyDualPDLibrary.so|0f340a8548851a747dbc62c62e90d7bdfe668746|0cd226a85d971a75ca37422b51469cfde75b1867
+vendor/lib/libSonyDualPDParam.so|98bfa5eb55902325eb72da0daf8e81f936fd760c|b14857eeb67e5b0e129ba830ba5958f80c10c757
 vendor/lib/libvideoutils.so
 vendor/lib/libcdsprpc.so
 vendor/lib/libmotimager_utils.so
@@ -555,22 +553,29 @@ vendor/lib/libchromatix_s5k4h8_zsl_preview_3a.so
 vendor/lib/libchromatix_s5k4h8_zsl_video_3a.so
 
 # Camera - Postprocessing
-system/lib/libdualcameraddm.so:vendor/lib/libdualcameraddm.so
+system/lib/libdualcameraddm.so:vendor/lib/libdualcameraddm.so|ea8d5269c9bc27bf57903eaa9bd3d37c57939275|a71ea8dc816b3cce1e6be554befc089323c1bc29
 system/lib/libS5k2l7Pdaf.so:vendor/lib/libS5k2l7Pdaf.so
 system/lib/libS5k2l7PdafCamif.so:vendor/lib/libS5k2l7PdafCamif.so
 
-# Camera-firmware
-vendor/firmware/cpp_firmware_v1_10_0.fw
-vendor/firmware/cpp_firmware_v1_12_0.fw
-vendor/firmware/cpp_firmware_v1_1_1.fw
-vendor/firmware/cpp_firmware_v1_1_6.fw
-vendor/firmware/cpp_firmware_v1_2_0.fw
-vendor/firmware/cpp_firmware_v1_4_0.fw
-vendor/firmware/cpp_firmware_v1_5_0.fw
-vendor/firmware/cpp_firmware_v1_5_1.fw
-vendor/firmware/cpp_firmware_v1_5_2.fw
-vendor/firmware/cpp_firmware_v1_6_0.fw
-vendor/firmware/cpp_firmware_v1_8_0.fw
+# Camera algorithms - from MSM8953-Revived Potter vendor
+vendor/lib/libchromaflash.so|4edd77812580e34148636b1d527345036cce0a71
+vendor/lib/libllvd_smore.so|75f67a6e15d4a4dc47ffa337165db5e48a48872b
+vendor/lib/liboptizoom.so|baa380a4603b7f247fc6c71260858318a4e6977a
+vendor/lib/libseemore.so|5f348d141a4e6a6c8c31b593b8f3dfe5f8095268
+vendor/lib/libtrueportrait.so|236c4e43a39c3ff70ad077ba54988dc115802f65
+vendor/lib/libubifocus.so|c0be7d438270bce89b5e10be8fe7e025f81bba4b
+
+# Camera mapper and sensor stack - from ali 9/PPS29.44
+vendor/lib/libmot_gpu_mapper.so|26e1baf284e0b9084f000afb44c4a9f948b00463|3408aa0f99db963336884f8a0ff4fb07e236ea2f
+vendor/lib/libdsutils.so:vendor/lib/libdsutils_ali.so|533739e5c52938a22e8e14dff5919340c924b5df|cc3b5df2aa9675913932576083e3ae25bd7d4820
+vendor/lib/libidl.so:vendor/lib/libidl_ali.so|2d97511414eb72a585006d209c189efa25704b85|11179efa2a06151accf7b97fb2f238a946a47ee8
+vendor/lib/libmdmdetect.so:vendor/lib/libmdmdetect_ali.so|964465c935ea9cf5e63b705b8764985d3ddca7db|e96970b4e8fefbed0026d97b43ed9623e97fe3df
+vendor/lib/libqmi_cci.so:vendor/lib/libqmi_cci_ali.so|4dc5d347af439f79d4a1075c89bb2664ad6fe07e|fe2f19d5ed110258a18cdbeaa39be2c0091aa5f4
+vendor/lib/libqmi_client_qmux.so:vendor/lib/libqmi_client_qmux_ali.so|71118551de2bcf392927ae71a5fbcb72956347a2|c2ce488dfa7b6ba1e58c99d7058ee1aee966dfb6
+vendor/lib/libqmi_common_so.so:vendor/lib/libqmi_common_so_ali.so|7cb3c3b53f16d7901b97d12214cf250cbaa403f6|7051b5bf9046c3a1c5362aa7989f10137c76d70d
+vendor/lib/libqmi_encdec.so:vendor/lib/libqmi_encdec_ali.so|1ddf0c820f5ea0804fc1c586bcf340c8a4b06aa1|c190b0e049fa0378a84a898754f471111bb7c0bf
+vendor/lib/libqmiservices.so:vendor/lib/libqmiservices_ali.so|63498b4dffe5afd844e653a35e480ac02b896037|4566b8195d3c77a33dd52a105022329850f0016a
+vendor/lib/libsensor1.so:vendor/lib/libsensor1_ali.so|a0654c8b443dd5fe1e64c94bf3e55ab2e6131edf|1f3f53f49f93e6bdcdc5e1952b062775bbd4d3e3
 
 # Camera-sensors
 vendor/lib/libmmcamera2_c2d_module.so
@@ -583,12 +588,12 @@ vendor/lib/libmmcamera2_is.so
 vendor/lib/libmmcamera2_isp_modules.so
 vendor/lib/libmmcamera2_mct.so
 vendor/lib/libmmcamera2_mct_shimlayer.so
-vendor/lib/libmmcamera2_pproc_modules.so
+vendor/lib/libmmcamera2_pproc_modules.so|9affd7a6380eb4434bf54c1dcb1978a763c4fb7b|9affd7a6380eb4434bf54c1dcb1978a763c4fb7b
 vendor/lib/libmmcamera2_pp_buf_mgr.so
 vendor/lib/libmmcamera2_q3a_core.so
 vendor/lib/libmmcamera2_sensor_modules.so
 vendor/lib/libmmcamera2_stats_algorithm.so
-vendor/lib/libmmcamera2_stats_modules.so
+vendor/lib/libmmcamera2_stats_modules.so|3d642598f864940e4b924ad566c2cb2608b5b1f7|810a92150c9ecdcc668ab294da3f315a3ab4ffbf
 vendor/lib/libmmcamera_ar1335.so
 vendor/lib/libmmcamera_chromaflash_lib.so
 vendor/lib/libmmcamera_dbg.so
@@ -604,7 +609,7 @@ vendor/lib/libmmcamera_faceproc.so
 vendor/lib/libmmcamera_fm24c64d_eeprom.so
 vendor/lib/libmmcamera_gt24c64_bear_eeprom.so
 vendor/lib/libmmcamera_gt24c64_mono_eeprom.so
-vendor/lib/libmmcamera_hdr_gb_lib.so
+vendor/lib/libmmcamera_hdr_gb_lib.so|4daef08b9f72bb93c62f5ebae74b00931c8c1eb7|d9749de7c60600e8aa6f2be879e7410bce582a48
 vendor/lib/libmmcamera_imglib.so
 vendor/lib/libmmcamera_imx219.so
 vendor/lib/libmmcamera_imx338.so
@@ -692,10 +697,7 @@ vendor/lib/libmmcamera_tintless_algo.so
 vendor/lib/libmmcamera_tintless_bg_pca_algo.so
 vendor/lib/libmmcamera_trueportrait_lib.so
 vendor/lib/libmmcamera_ubifocus_lib.so
-vendor/lib/libmmcamera_vstab_module.so|8c6ec8a0734604eb0f0ce74504d6aa8f782597f2
-
-# charging
-vendor/bin/charge_only_mode
+vendor/lib/libmmcamera_vstab_module.so|8c6ec8a0734604eb0f0ce74504d6aa8f782597f2|547124c5327a24892c2e34bf42579b30a2ebbafe
 
 # Display-calibration
 vendor/etc/qdcm_calib_data_mipi_mot_vid_auo_1080p_565.xml
@@ -746,10 +748,16 @@ vendor/lib64/libkeymasterutils.so|75d58b3f6aea66220c3352e4bef33dad9333fd1d
 vendor/lib/hw/keystore.msm8953.so|c56d3768e04fc180d844dbca94be8c27770e37d5
 vendor/lib64/hw/keystore.msm8953.so|9660e1c13a3589114cf18db58e5b3c3c9e14059b
 
+# Qualcomm secure environment
+vendor/bin/qseecomd|12fde638ad4528c06fe336342862fd0ffc033dd0
+
+# Radio (RIL) - from Redmi Note 12 Pro 4G (codenamed `sweet_k6a`) OS1.0.10.0.THGMIXM
+vendor/bin/rmt_storage|b0906f2afc42851bada47d49479cafeed888484a
+
 # Fingerprint
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice|b1d29669dac7f9e1993b6a975825cee8a51571f2
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice|3e779fc4103d685f7e6ea64cfd896a0407e501a9|51eb51ca3f1b7769c94a69c6dbdac6eb19ffd6f3
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc|7574aa1db5fc0a8343cdd8910e62994d650fbe59
-vendor/lib/com.fingerprints.extension@1.0.so
+vendor/lib/com.fingerprints.extension@1.0.so|d5687a1b1bd35b120f96651bae7a333a8a468f2a|3474a0297569f0db40d0d30c31d47ba7c9419a71
 
 # Display Panels
 vendor/firmware/focaltech-biel-ft5446-03-0001-ali.bin

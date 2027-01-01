@@ -25,7 +25,15 @@
 # OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
 # ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #
+
+import /vendor/etc/init/hw/init.hidl.sensor.rc
+
+on post-fs-data
+    mkdir /data/vendor/.fps 0770 system vendor_fingerp
+
 on boot
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/dev_enable
+    chown system system /sys/devices/platform/soc/soc:fpc_fpc1020/irq
     chown system system /sys/homebutton/enable
     chown system system /sys/homebutton/enable_off
     chown system system /sys/homebutton/haptic
@@ -40,12 +48,12 @@ on boot
     chown system system /sys/homebutton/key_screenoff_dbltap
     chown system system /sys/homebutton/key_screenoff_left
     chown system system /sys/homebutton/key_screenoff_right
-    
-    on init && property:ro.boot.hardware.sku=XT1925-5
+
+on init && property:ro.boot.hardware.sku=XT1925-5
     setprop ro.boot.product.hardware.sku nfc
 
-    on init && property:ro.boot.hardware.sku=XT1925-4
+on init && property:ro.boot.hardware.sku=XT1925-4
     setprop ro.boot.product.hardware.sku nfc
 
-    on init && property:ro.boot.hardware.sku=XT1925-7
+on init && property:ro.boot.hardware.sku=XT1925-7
     setprop ro.boot.product.hardware.sku nfc

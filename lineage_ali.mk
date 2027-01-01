@@ -13,28 +13,23 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-# Inherit from ali device
-$(call inherit-product, device/motorola/ali/device.mk)
-
-# Inherit some common Lineage stuff.
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+$(call inherit-product, $(LOCAL_PATH)/device.mk)
 
 # Boot animation
 TARGET_SCREEN_WIDTH := 1080
 TARGET_SCREEN_HEIGHT := 2160
 TARGET_BOOTANIMATION_HALF_RES := true
 
-PRODUCT_SYSTEM_PROPERTY_BLACKLIST := ro.product.model
-
-## Device identifier. This must come after all inclusions
 PRODUCT_BRAND := motorola
-PRODUCT_MANUFACTURER := motorola
-PRODUCT_NAME := lineage_ali
 PRODUCT_DEVICE := ali
-PRODUCT_MODEL := moto g(6)
+PRODUCT_MANUFACTURER := motorola
+PRODUCT_MODEL := Moto G (6)
+PRODUCT_NAME := lineage_ali
 
-# Build Fingerprint
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="ali-user 9 PPS29.118-15-11-16 3afd9 release-keys"
-
-BUILD_FINGERPRINT := motorola/ali/ali:9/PPS29.118-11/aa435:user/release-keys
+    BuildFingerprint="motorola/ali/ali:9/PPS29.118-11/aa435:user/release-keys" \
+    BuildDesc="ali-user 9 PPS29.118-15-11-16 3afd9 release-keys" \
+    DeviceName=ali
