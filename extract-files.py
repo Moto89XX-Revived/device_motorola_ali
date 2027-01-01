@@ -45,6 +45,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libgui_vendor.so')
         .add_needed('libcamera_graphicbuffer_shim.so')
         .binary_regex_replace(rb'(_ZNK?7android13)GraphicBuffer', rb'\1SandersBuffer'),
+    'vendor/lib/libmmcamera_faceproc.so': blob_fixup()
+        .clear_symbol_version('__aeabi_memcpy')
+        .clear_symbol_version('__aeabi_memset')
+        .clear_symbol_version('__gnu_Unwind_Find_exidx'),
     'vendor/lib/libmmcamera2_pproc_modules.so': blob_fixup()
         .binary_regex_replace(rb'ro\.product\.manufacturer', b'ro.product.nopefacturer'),
     'vendor/lib/libmmcamera_vstab_module.so': blob_fixup()

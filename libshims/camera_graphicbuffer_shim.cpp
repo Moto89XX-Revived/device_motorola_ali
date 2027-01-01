@@ -107,6 +107,11 @@ status_t _ZNK7android13SandersBuffer9initCheckEv(const void* object) {
     return unwrap(object)->initCheck();
 }
 
+status_t _ZN7android13SandersBuffer4lockEjPPv(
+        void* object, uint32_t usage, void** address) {
+    return unwrap(object)->lock(usage, address, nullptr, nullptr);
+}
+
 status_t _ZN7android13SandersBuffer4lockEjPPvPiS3_(
         void* object, uint32_t usage, void** address, int32_t* bytesPerPixel,
         int32_t* bytesPerStride) {
