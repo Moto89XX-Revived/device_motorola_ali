@@ -14,8 +14,8 @@
 	<ctl name="Voip Tx Mute" id="1" value="500" />
 	<ctl name="Voip Rx Gain" id="0" value="0" />
 	<ctl name="Voip Rx Gain" id="1" value="20" />
-	<ctl name="IN1L Mux" value="A" />
-	<ctl name="IN1R Mux" value="A" />
+	<ctl name="IN1L Analog Mux" value="A" />
+	<ctl name="IN1R Analog Mux" value="A" />
 	<ctl name="IN1L Volume" value="18" />
 	<ctl name="IN1R Volume" value="18" />
 	<ctl name="IN2L Volume" value="18" />
@@ -67,7 +67,6 @@
 	<ctl name="HPOUT1 Digital Switch" id="0" value="0" />
 	<ctl name="HPOUT1 Digital Switch" id="1" value="0" />
 	<ctl name="SPKDAT1 High Performance Switch" value="1" />
-	<ctl name="PDM Mux" value="On" />
 	<ctl name="Voip Mode Config" value="12" />
 	<ctl name="Voip Rate Config" value="0" />
 	<ctl name="Voip Evrc Min Max Rate Config" id="0" value="1" />
@@ -222,10 +221,8 @@
 	<ctl name="ISRC2DEC4 Input 1" value="IN2R" />
 	<ctl name="ISRC2INT1 Input 1" value="None" />
 	<ctl name="ISRC2INT2 Input 1" value="None" />
-	<ctl name="CLKSEL MUX" value="PDM" />
 	<ctl name="SPKDAT1L Input 1" value="DSP1.1" />
 	<ctl name="SPKDAT1 High Performance Switch" value="1" />
-	<ctl name="AMP PDM Gain" value="9" />
 	<ctl name="SPKDAT1 Digital Switch" id="0" value="1" />
 	<ctl name="SPKDAT1 Digital Switch" id="1" value="0" />
 
@@ -778,7 +775,6 @@
 	</path>
 
 	<path name="speaker">
-		<ctl name="PDM Mux" value="Off" />
 		<ctl name="SLIM_0_RX Channels" value="One" />
 		<ctl name="AIF1TX1 Input 1" value="SLIMRX1" />
 		<ctl name="AIF1TX1 Input 1 Volume" value="32" />
@@ -801,7 +797,6 @@
 	</path>
 
 	<path name="handset">
-		<ctl name="PDM Mux" value="Off"/>
 		<ctl name="Mods Codec Volume" value="0"/>
 		<ctl name="AIF1TX1 Input 2" value="SLIMRX1" />
 		<ctl name="AIF1TX1 Input 2 Volume" value="32" />
@@ -833,7 +828,7 @@
 
 	<path name="headset-mic">
 		<path name="AOV" />
-		<ctl name="IN1R Mux" value="B" />
+		<ctl name="IN1R Analog Mux" value="B" />
 		<ctl name="IN1R Digital Volume" value="128" />
 		<ctl name="IN1R Volume" value="16" />
 		<ctl name="ISRC2DEC4 Input 1" value="IN1R" />
@@ -1044,7 +1039,7 @@
 
 	<path name="voice-tty-full-headset-mic">
 		<path name="AOV" />
-		<ctl name="IN1R Mux" value="B" />
+		<ctl name="IN1R Analog Mux" value="B" />
 		<ctl name="IN1R Digital Volume" value="128" />
 		<ctl name="IN1R Volume" value="0" />
 		<ctl name="ISRC2DEC4 Input 1" value="IN1R" />
