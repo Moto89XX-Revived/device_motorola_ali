@@ -9,6 +9,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.ali.metadata.rc",
+    src: "etc/init.ali.metadata.rc",
+    filename: "00-ali-metadata.rc",
+    sub_dir: "init",
+}
+
+prebuilt_etc {
     name: "init.mmi.overlay.rc",
     src: "etc/init.mmi.overlay.rc",
     sub_dir: "init/hw",

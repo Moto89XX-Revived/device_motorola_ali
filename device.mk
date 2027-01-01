@@ -80,6 +80,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.qcom.ramdisk \
+    init.ali.metadata.rc \
     init.mmi.overlay.rc \
     tas2557_cal_symlink
 
