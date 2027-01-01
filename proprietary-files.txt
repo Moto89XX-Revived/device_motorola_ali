@@ -777,3 +777,6 @@ vendor/firmware/marley-dsp1-ultrasound.wmfw
 vendor/firmware/marley-dsp2-aov-frontend.wmfw
 vendor/firmware/marley-dsp2-aov-vrgain.bin
 vendor/firmware/marley-dsp3-aov-control.wmfw
+
+# Sensors - from ali 9/PPS29.55-37-4
+vendor/bin/sensors.qti|5c948eb33e1be02f4a6a2f22bbf34188f3152c4e
