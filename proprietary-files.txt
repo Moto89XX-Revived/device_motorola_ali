@@ -755,7 +755,7 @@ vendor/bin/qseecomd|12fde638ad4528c06fe336342862fd0ffc033dd0
 vendor/bin/rmt_storage|b0906f2afc42851bada47d49479cafeed888484a
 
 # Fingerprint
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice|3e779fc4103d685f7e6ea64cfd896a0407e501a9|51eb51ca3f1b7769c94a69c6dbdac6eb19ffd6f3
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice|3e779fc4103d685f7e6ea64cfd896a0407e501a9|49974355af56a443678982a79905f6440ca80f7a
 vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc|7574aa1db5fc0a8343cdd8910e62994d650fbe59
 vendor/lib/com.fingerprints.extension@1.0.so|d5687a1b1bd35b120f96651bae7a333a8a468f2a|3474a0297569f0db40d0d30c31d47ba7c9419a71
 

@@ -57,3 +57,6 @@ on init && property:ro.boot.hardware.sku=XT1925-4
 
 on init && property:ro.boot.hardware.sku=XT1925-7
     setprop ro.boot.product.hardware.sku nfc
+
+on init
+    symlink /sys/devices/platform/soc /dev/fpc_sys_soc
