@@ -3,3 +3,10 @@ genfscon sysfs /devices/platform/soc/soc:fpc_fpc1020 u:object_r:sysfs_ali_fpc:s0
 genfscon sysfs /devices/platform/soc/4080000.qcom,mss/subsys0/name     u:object_r:sysfs_ssr:s0
 genfscon sysfs /devices/platform/soc/soc:qcom,kgsl-hyp/subsys1/name    u:object_r:sysfs_ssr:s0
 genfscon sysfs /devices/platform/soc/1de0000.qcom,venus/subsys4/name   u:object_r:sysfs_ssr:s0
+
+# Wakeup sources, read by system_suspend for the wakelock statistics
+genfscon sysfs /devices/platform/soc/78b5000.i2c/i2c-1/1-0022/dual_role_usb/otg_default/wakeup  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/78b5000.i2c/i2c-1/1-0022/power_supply/usbc/wakeup          u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/78b5000.i2c/i2c-1/1-0022/wakeup                            u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/78b6000.i2c/i2c-2/2-001d/wakeup                            u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:fpc_fpc1020/wakeup                                     u:object_r:sysfs_wakeup:s0
