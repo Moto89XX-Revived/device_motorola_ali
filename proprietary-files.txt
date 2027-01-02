@@ -8,7 +8,6 @@ vendor/etc/acdbdata/common/Headset_cal.acdb
 vendor/etc/acdbdata/common/Speaker_cal.acdb
 
 # Camera
-vendor/lib/hw/camera.msm8953.so|3696b9e377f8b6e77c6ece5a63603019ddc84bbc|10fd785d73f24616783a33e79685ff2026e20945
 vendor/lib/libmot_lux_standardization.so
 vendor/lib/libgralloc1.so;DISABLE_CHECKELF|f1455fd1d2aad43de4ffa864215a6064a2041154|b0fc7e522117cb934da2f0f62fff70bd7bc2c282
 vendor/lib/libmotocalibration.so
@@ -23,10 +22,8 @@ vendor/lib/libjpegdmahw.so
 vendor/lib/libjpegehw.so
 vendor/lib/libmm-qcamera.so
 vendor/lib/libmmjpeg.so
-vendor/lib/libmmjpeg_interface.so
 vendor/lib/libmmqjpegdma.so
 vendor/lib/libmmqjpeg_codec.so
-vendor/lib/libqomx_core.so
 vendor/lib/libqomx_jpegdec.so
 vendor/lib/libqomx_jpegenc.so
 vendor/lib/libqomx_jpegenc_pipe.so
@@ -613,7 +610,6 @@ vendor/lib/libmmcamera_hdr_gb_lib.so|4daef08b9f72bb93c62f5ebae74b00931c8c1eb7|d9
 vendor/lib/libmmcamera_imglib.so
 vendor/lib/libmmcamera_imx219.so
 vendor/lib/libmmcamera_imx338.so
-vendor/lib/libmmcamera_interface.so
 vendor/lib/libmmcamera_isp_abf40.so
 vendor/lib/libmmcamera_isp_bcc40.so
 vendor/lib/libmmcamera_isp_be_stats44.so

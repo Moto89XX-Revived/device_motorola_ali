@@ -35,9 +35,6 @@ ali_lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib/hw/camera.msm8953.so': blob_fixup()
-        .binary_regex_replace(rb'service\.bootanim\.exit', b'service.bootanim.hold')
-        .remove_needed('android.frameworks.displayservice@1.0.so'),
     'vendor/lib/libgralloc1.so': blob_fixup()
         .replace_needed('libgrallocutils.so', 'libgralloc1shim.so'),
     'vendor/lib/libmot_gpu_mapper.so': blob_fixup()
